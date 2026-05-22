@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aneeshwaran - UI/UX & Visual Designer</title>
+    <meta
+      name="description" 
+      content="Portfolio website for Aneeshwaran, a UI/UX and visual designer crafting digital products with purpose and measurable impact."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Aneeshwaran home">
+        <span class="brand-mark">A.</span>
+        <span>Aneesh.</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Open navigation</span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#work">Works</a>
+        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Feedback</a>
+        <a class="talk-link" href="#contact">Let's talk</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="availability">Available for projects</p>
+            <h1>
+              <span>Design with</span>
+              <span>purpose. <em>Experience</em></span>
+              <span>with impact</span>
+            </h1>
+            <p class="hero-intro">
+              UI/UX designer with 4+ years of experience creating impactful digital products and seamless user
+              experiences through research, interaction design, usability optimization, and AI-assisted workflows.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#work">View work</a>
+              <a class="button ghost" href="#contact">Let's collaborate</a>
+            </div>
+            <dl class="stats" aria-label="Portfolio stats">
+              <div>
+                <dt>4+</dt>
+                <dd>Years experience</dd>
+              </div>
+              <div>
+                <dt>18+</dt>
+                <dd>Happy clients</dd>
+              </div>
+              <div>
+                <dt>24+</dt>
+                <dd>Projects done</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual" aria-label="Designer profile">
+            <div class="name-layer">Aneesh<span>waran</span></div>
+            <div class="portrait-card">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=90"
+                alt="Portrait of a designer"
+              >
+            </div>
+            <div class="role-layer">
+              <strong>Designer</strong>
+              <span>UI UX & Visual</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-strip" aria-label="Design skills">
+          <span>Motion graphics</span>
+          <span>SaaS products</span>
+          <span>Design systems</span>
+          <span>Conversion optimization</span>
+          <span>UI design</span>
+          <span>UX research</span>
+          <span>Brand design</span>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected projects</p>
+            <h2>Recent <span>Work</span></h2>
+          </div>
+          <div class="filters" aria-label="Project filters">
+            <button type="button" class="is-active" data-filter="all">All</button>
+            <button type="button" data-filter="web">Web design</button>
+            <button type="button" data-filter="branding">Branding</button>
+            <button type="button" data-filter="mobile">Mobile</button>
+          </div>
+        </div>
+
+        <div class="project-grid" data-project-grid>
+          <article class="project-card" data-category="web">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
+              alt="Analytics dashboard interface on a laptop"
+            >
+            <div class="project-body">
+              <div class="tags">
+                <span>Website</span>
+                <span>SaaS</span>
+                <span>Dashboard</span>
+              </div>
+              <h3>Nexora Analytics Dashboard</h3>
+              <p>Complete redesign of a B2B analytics platform, improving retention through clearer data workflows.</p>
+              <a href="#contact">View case study</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="mobile branding">
+            <img
+              src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80"
+              alt="Mobile app screens arranged on a light background"
+            >
+            <div class="project-body">
+              <div class="tags">
+                <span>Branding</span>
+                <span>Mobile app</span>
+                <span>Wellness</span>
+              </div>
+              <h3>Magicbot Branding Website</h3>
+              <p>End-to-end design for a mental wellness app, from brand identity to interactive prototypes.</p>
+              <a href="#contact">View case study</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="branding web">
+            <div class="project-placeholder warm">Work 3</div>
+            <div class="project-body">
+              <div class="tags">
+                <span>Branding</span>
+                <span>Website</span>
+              </div>
+              <h3>Bonjicra Studio Identity</h3>
+              <p>Brand identity and website for a boutique travel studio capturing exploration and adventure.</p>
+              <a href="#contact">View case study</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-placeholder green">Work 4</div>
+            <div class="project-body">
+              <div class="tags">
+                <span>E-commerce</span>
+                <span>Webflow</span>
+              </div>
+              <h3>Grove Sustainable Marketplace</h3>
+              <p>Post-launch journey optimization for an eco-focused marketplace, improving purchase confidence.</p>
+              <a href="#contact">View case study</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div>
+          <p class="eyebrow">Career</p>
+          <h2>Experience</h2>
+        </div>
+        <div class="experience-list">
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>2023 - Present</span>
+              <strong>BlindMarix</strong>
+            </div>
+            <div class="experience-copy">
+              <h3>UI/UX Designer</h3>
+              <ul>
+                <li>Increased user engagement by 35% by redesigning core user flows across web and mobile platforms.</li>
+                <li>Reduced user drop-off rate by 28% through usability testing and friction-point analysis.</li>
+                <li>Accelerated product cycles by creating reusable design systems and scalable UI components.</li>
+                <li>Improved task success rate from 72% to 89% by simplifying navigation and key journeys.</li>
+                <li>Conducted research and usability testing that improved overall UX performance by 30%.</li>
+              </ul>
+              <p class="result-bar">Scaled the agency to 6-figure revenue within the first year</p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Jul 2022 - Aug 2023</span>
+              <strong>FA Software solutions</strong>
+            </div>
+            <div class="experience-copy">
+              <h3>UI/UX Designer</h3>
+              <ul>
+                <li>Boosted product usability score by 32% by redesigning key workflows and heuristic issues.</li>
+                <li>Delivered 10+ high-fidelity prototypes, reducing developer rework with clear documentation.</li>
+                <li>Improved feature adoption rate by 27% by designing intuitive, user-centered interfaces.</li>
+                <li>Collaborated with product managers to translate requirements into solutions.</li>
+                <li>Identified and resolved usability issues, leading to a 22% lift in user satisfaction ratings.</li>
+              </ul>
+              <p class="result-bar">Stories engagement grew by 20% post-launch redesign</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section services-tools-section" id="services">
+        <div class="services-column">
+          <p class="eyebrow">What I do</p>
+          <h2>Services</h2>
+          <div class="service-list">
+            <a href="#contact">Mobile applications <span>/</span></a>
+            <a href="#contact">Brand Design <span>/</span></a>
+            <a href="#contact">Motion Graphics <span>/</span></a>
+            <a href="#contact">Product Strategy <span>/</span></a>
+            <a href="#contact">Design Systems <span>/</span></a>
+          </div>
+        </div>
+
+        <div class="tools-column">
+          <p class="eyebrow">Tech stack</p>
+          <h2>Tools</h2>
+          <div class="tool-pills" aria-label="Tools">
+            <span>Figma</span>
+            <span>Photoshop</span>
+            <span>Illustrator</span>
+            <span>Framer</span>
+            <span>Notion</span>
+            <span>Webflow</span>
+            <span>Principle</span>
+            <span>Canva</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section impacts-section">
+        <p class="eyebrow">Why work with me</p>
+        <h2>The <span>Impacts</span></h2>
+        <div class="impact-grid">
+          <article>
+            <span>01</span>
+            <h3>Design-Ready Designs</h3>
+            <p>Every deliverable is pixel-perfect and developer-ready, with clean handoff files.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Strategy First</h3>
+            <p>Design decisions are rooted in business goals, user research, and conversion clarity.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Conversion-Focused</h3>
+            <p>Beautiful and functional. Every design is crafted to drive engagement and retention.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Weekly Syncs</h3>
+            <p>Regular touchpoints keep you in the loop without slowing the process down.</p>
+          </article>
+          <article>
+            <span>05</span>
+            <h3>Lightning-Fast Turnaround</h3>
+            <p>Fast does not mean rushed. Systems and processes move work quickly.</p>
+          </article>
+          <article>
+            <span>06</span>
+            <h3>Flexible & Scalable</h3>
+            <p>Subscribe, pause, or cancel anytime. Work that grows with your needs.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section client-words-section">
+        <p class="eyebrow">Social proof</p>
+        <h2>Client <span>Words</span></h2>
+        <div class="testimonial-grid">
+          <article>
+            <span class="quote">"</span>
+            <p>Aneesh delivered a beautiful, user-friendly landing page that truly captures our brand's essence.</p>
+            <div class="client">
+              <span>S</span>
+              <div>
+                <strong>Sara Ahmed</strong>
+                <small>Founder, Sara</small>
+                <b>*****</b>
+              </div>
+            </div>
+          </article>
+          <article>
+            <span class="quote">"</span>
+            <p>The design exceeded our expectations. The landing page is sleek, functional, and improved our customer experience.</p>
+            <div class="client">
+              <span>E</span>
+              <div>
+                <strong>Elizabeth Taylor</strong>
+                <small>CEO, Maplroad</small>
+                <b>*****</b>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <p class="eyebrow">Questions</p>
+        <h2>FAQ</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Who is this service best for?</summary>
+            <p>Founders, agencies, and product teams who need polished UI/UX design with quick, reliable delivery.</p>
+          </details>
+          <details>
+            <summary>Can I really pause or end my subscription anytime?</summary>
+            <p>Yes. You can pause when priorities shift and continue when design work is needed again.</p>
+          </details>
+          <details>
+            <summary>Which platforms do you develop websites in?</summary>
+            <p>Design work can be prepared for Webflow, Framer, React, static websites, and handoff to engineering teams.</p>
+          </details>
+          <details>
+            <summary>How fast will I receive my designs?</summary>
+            <p>Most design requests move in weekly cycles, with smaller tasks often completed faster.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section cta-section" id="contact">
+        <p class="eyebrow">Let's work together</p>
+        <div class="cta-copy">
+          <h2>Ready to <span>Build?</span></h2>
+          <p>Have a project in mind? Let’s connect and create something extraordinary together.</p>
+          <div class="cta-actions">
+            <a class="button primary" href="mailto:hello@example.com">Send an email</a>
+            <a class="button secondary" href="https://calendly.com" target="_blank" rel="noreferrer">Book a call</a>
+            <a class="button secondary" href="https://www.linkedin.com" target="_blank" rel="noreferrer">In LinkedIn</a>
+            <a class="button secondary" href="https://dribbble.com" target="_blank" rel="noreferrer">Dribble</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">Aneesh.</div>
+        <nav class="footer-links">
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
